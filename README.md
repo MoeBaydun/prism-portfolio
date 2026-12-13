@@ -1,4 +1,4 @@
-# 3D Portfolio Website
+# Prism Portfolio
 
 A modern 3D portfolio website template with smooth scrolling, interactive 3D visuals, and hover animations. Built with **React**, **Vite**, **Three.js**, **GSAP**, **Lenis**, and **Barba.js**.
 
